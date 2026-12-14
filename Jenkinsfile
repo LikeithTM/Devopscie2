@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     tools {
-        jdk 'JDK25'
+        jdk 'JDK 25'
         maven 'Maven-3.10'
     }
 
@@ -37,8 +37,9 @@ pipeline {
                 withSonarQubeEnv('SonarQube-Local') {
                     bat '''
                         mvn sonar:sonar ^
-                        -Dsonar.projectKey=simple-calculator ^
-                        -Dsonar.projectName="Simple Calculator"
+                        -Dsonar.projectKey=Devopscie2 ^
+                        -Dsonar.projectName="Devopscie2" ^
+                        -Dsonar.token=%SONAR_AUTH_TOKEN%
                     '''
                 }
             }
