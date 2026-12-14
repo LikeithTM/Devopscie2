@@ -11,7 +11,7 @@ pipeline {
             steps {
                 echo 'Pulling latest code from GitHub...'
                 git branch: 'main',
-                    url: '<YOUR-GITHUB-REPO-URL>'
+                    url: 'https://github.com/LikeithTM/Devopscie2.git'
             }
         }
 
